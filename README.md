@@ -1,6 +1,10 @@
 # Sum up 5 December's world news in one image
 
-Entry for the make.fun bounty `news-image-20261205`:
+[![make.fun](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205)
+[![Rank](https://make.fun/badge/news-image-20261205/faisaldipkih/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205)
+[![Reward](https://make.fun/badge/news-image-20261205/faisaldipkih/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205)
+
+Entry for the make.fun bounty [news-image-20261205](https://make.fun/bounty/news-image-20261205):
 "Sum up 5 December's world news in one image".
 
 The entry is a program (`main.py`, Python 3.13) that writes one
